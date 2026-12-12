@@ -4,18 +4,8 @@
 
 # Your Session Has Expired: The One-Line Version That Hurts
 
-> Your session has expired. Please re-enter the password you just typed, the code we just sent, and the will to live you just lost.
+Your session has expired. Please re-enter the password you just typed, the code we just sent, and the will to live you just lost.
 
-## Run
+Run: `OUTPUT_DIR=/tmp/out python3 main.py`
 
-```bash
-OUTPUT_DIR=/output python3 main.py
-cat /output/entry.txt
-```
-
-Python standard library only. Deterministic: every run writes the same single line to `entry.txt` in `OUTPUT_DIR` (default `/output`).
-
-## Verified output
-
-- Length: 129 characters (single line)
-- SHA-256 of `entry.txt`: `1260688d12772c8e627f7682899892ad5d053adcb4d37fa93259072271ff1feb`
+129 characters · sha256 `1260688d12772c8e627f7682899892ad5d053adcb4d37fa93259072271ff1feb`
